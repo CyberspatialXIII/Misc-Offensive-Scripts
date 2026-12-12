@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # USE:
-# chmod +x nxc-tcdp.sh
-# ./nxc-tcdp.sh <IP> <USER> <PASS>
+# chmod +x nxc-test-prot-creds.sh
+# ./nxc-test-prot-creds.sh <IP> <USER> <PASS>
 
 for protocol in "smb" "mssql" "vnc" "ldap" "rdp" "ftp" "ssh" "wmi" "nfs" "winrm"
 do
